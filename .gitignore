@@ -1,0 +1,20 @@
+# 1. 忽略 Python 和 运行环境的缓存
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# 2. 忽略生成的图片和视频素材 (防止仓库爆炸！)
+outputs/frames/*
+outputs/videos/*
+!outputs/frames/.gitkeep
+!outputs/videos/.gitkeep
+
+# 3. 忽略本地的实时工作状态进度
+configs/workspace.json
+
+# 4. 系统自带的垃圾文件
+.DS_Store
+Thumbs.db
